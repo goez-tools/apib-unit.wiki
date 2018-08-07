@@ -1,1 +1,1 @@
-Welcome to the apib-unit wiki!
+* [Example for Laravel API schema validating](https://github.com/goez-tools/apib-unit/wiki/Example-for-Laravel-API-schema-validating)
